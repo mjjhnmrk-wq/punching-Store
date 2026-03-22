@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <title>Punching bag | Clean E-Commerce</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    /* Simple, clean styling */
+    body {
+      background: #f5f7fb;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .card {
+      border: none;
+      border-radius: 1rem;
+      transition: all 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.08) !important;
+    }
+    .card-img-top {
+      border-top-left-radius: 1rem;
+      border-top-right-radius: 1rem;
+      object-fit: cover;
+      height: 200px;
+      background-color: #e9ecef;
+    }
+    .btn-add {
+      background-color: #0d6efd;
+      color: white;
+      border-radius: 2rem;
+      padding: 0.4rem 1.2rem;
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: 0.15s;
+    }
+    .btn-add:hover {
+      background-color: #0b5ed7;
+      transform: scale(0.96);
+    }
+    .order-card {
+      background: white;
+      border-radius: 1.5rem;
+      border: none;
+    }
+    footer {
+      background: #1e2a3e;
+      color: #e2e8f0;
+    }
+    footer a {
+      color: #cbd5e1;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+    .navbar {
+      background: white !important;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .section-title {
+      font-weight: 600;
+      letter-spacing: -0.2px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== HEADER / NAVIGATION (Simple) ========== -->
+<nav class="navbar navbar-expand-lg py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" href="#">
+      <i class="bi bi-shop text-primary me-2"></i>PunchingBag<span class="text-primary">SHOP</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navSimple" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navSimple">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+        <li class="nav-item"><a class="nav-link fw-semibold active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#order">Order</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- tiny intro -->
+<section id="home" class="py-4">
+  <div class="container text-center">
+    <h2 class="display-6 fw-semibold">Punching bag</h2>
+    <p class="text-secondary">If You Want to Punch Buy Them</p>
+  </div>
+</section>
+
+<!-- ========== PRODUCTS SECTION (Bootstrap cards with actual images) ========== -->
+<section id="products" class="py-4 pb-5">
+  <div class="container">
+    <h3 class="section-title mb-4 text-center"><i class="bi bi-grid-3x3-gap-fill me-2"></i>Our Products</h3>
+    <div class="row g-4">
+      
+      <!-- Card 1: Classic Watch (image: wristwatch) -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="c:\Users\ADMIN\Pictures\Screenshots\Screenshot 2026-03-22 140854.png" class="card-img-top" alt="CK TUBO">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">CK TUBO</h5>
+            <p class="card-text text-secondary">Gwapo kaayu lami kaayu (sumbagun)</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fs-5 fw-bold text-dark">$1.99</span>
+              <button class="btn btn-add quick-add" data-name="CK TUBO" data-price="1.99">Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Card 2: Wireless Buds (image: headphones/earbuds) -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="c:\Users\ADMIN\Pictures\Camera Roll\WIN_20260315_13_34_55_Pro.jpg" class="card-img-top" alt="Gab De guzman">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Gab De guzman</h5>
+            <p class="card-text text-secondary">Gangsta nang aces</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fs-5 fw-bold text-dark">$2.02</span>
+              <button class="btn btn-add quick-add" data-name="Gab De guzman" data-price="2.02">Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Card 3: Urban Backpack (image: backpack) -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow-sm h-100">
+          <img src="c:\Users\ADMIN\Pictures\Screenshots\Screenshot 2026-03-22 142018.png" class="card-img-top" alt="Jerv Morado">
+          <div class="card-body">
+            <h5 class="card-title fw-semibold">Jerv Morado</h5>
+            <p class="card-text text-secondary">New hairstyle</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fs-5 fw-bold text-dark">$1.90</span>
+              <button class="btn btn-add quick-add" data-name="Jerv Morado" data-price="1.90">Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+     
+
+<!-- ========== ORDER FORM SECTION (Simple & clean) ========== -->
+<section id="order" class="py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="order-card p-4 p-md-5 shadow-sm">
+          <h3 class="section-title mb-3 text-center"><i class="bi bi-cart3 me-2"></i>Order Form</h3>
+          <p class="text-center text-secondary mb-4">Fill the details and we'll process your order</p>
+          
+          <form id="simpleOrderForm" novalidate>
+            <!-- Name field -->
+            <div class="mb-3">
+              <label for="name" class="form-label fw-semibold">Full Name *</label>
+              <input type="text" class="form-control form-control-lg rounded-3" id="name" placeholder="John Carter" required>
+              <div class="invalid-feedback">Name is required.</div>
+            </div>
+            
+            <!-- Email field -->
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Email Address *</label>
+              <input type="email" class="form-control form-control-lg rounded-3" id="email" placeholder="hello@example.com" required>
+              <div class="invalid-feedback">Valid email required.</div>
+            </div>
+            
+            <!-- Product selection -->
+            <div class="mb-3">
+              <label for="product" class="form-label fw-semibold">Select Product *</label>
+              <select class="form-select form-select-lg rounded-3" id="product" required>
+                <option value="" disabled selected>-- Choose a product --</option>
+                <option value="CK TUBO">CK TUBO - $1.99</option>
+                <option value="Gab De Guzman">Gab De Guzman - $2.02</option>
+                <option value="Jerv Morado">Jerv Morado - $1.90</option>
+               
+              </select>
+              <div class="invalid-feedback">Please choose a product.</div>
+            </div>
+
+            <!-- Quantity -->
+            <div class="mb-4">
+              <label for="qty" class="form-label fw-semibold">Quantity *</label>
+              <input type="number" class="form-control form-control-lg rounded-3" id="qty" min="1" value="1" required>
+              <div class="invalid-feedback">Quantity must be at least 1.</div>
+            </div>
+            
+            <!-- Submit button -->
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+              <button type="reset" class="btn btn-outline-secondary btn-lg px-4 rounded-pill">Reset</button>
+              <button type="submit" class="btn btn-primary btn-lg px-5 rounded-pill fw-semibold">Place Order</button>
+            </div>
+          </form>
+          
+          <!-- message area -->
+          <div id="orderMessage" class="mt-4" style="display: none;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER (social links, contact, copyright) ========== -->
+<footer id="contact" class="pt-5 pb-4 mt-4">
+  <div class="container">
+    <div class="row gy-4">
+      <!-- contact info & copyright combined -->
+      <div class="col-md-5">
+        <h5 class="fw-bold mb-3"><i class="bi bi-envelope-paper me-2"></i>Contact</h5>
+        <p><i class="bi bi-envelope me-2"></i> hello@punchingbagstore.com</p>
+        <p><i class="bi bi-telephone me-2"></i> +1 (555) 678-1234</p>
+        <p class="small mt-2">&copy; 2026 Punching bag Store. All rights reserved.</p>
+      </div>
+      
+      <!-- social media links -->
+      <div class="col-md-4">
+        <h5 class="fw-bold mb-3">Follow us</h5>
+        <div class="d-flex gap-3 fs-4">
+          <a href="#" class="text-white-50"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white-50"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-white-50"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white-50"><i class="bi bi-tiktok"></i></a>
+        </div>
+        <div class="mt-3">
+          <p class="mb-0 small">📍 123 Market Street, Austin, TX</p>
+        </div>
+      </div>
+      
+      <!-- extra info links -->
+      <div class="col-md-3">
+        <h5 class="fw-bold mb-3">Info</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white-50 small">Shipping policy</a></li>
+          <li><a href="#" class="text-white-50 small">Returns</a></li>
+          <li><a href="#" class="text-white-50 small">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="mt-4 bg-secondary">
+    <div class="text-center small text-white-50 pt-2">
+      <i class="bi bi-bag-heart"></i> Made with love by Punching bag Store Team
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  (function() {
+    // DOM elements
+    const orderForm = document.getElementById('simpleOrderForm');
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const productSelect = document.getElementById('product');
+    const qtyInput = document.getElementById('qty');
+    const messageDiv = document.getElementById('orderMessage');
+    
+    // Helper: show feedback inside form area
+    function showMessage(msg, isError = false) {
+      messageDiv.style.display = 'block';
+      messageDiv.innerHTML = `
+        <div class="alert alert-${isError ? 'danger' : 'success'} alert-dismissible fade show rounded-3" role="alert">
+          <i class="bi bi-${isError ? 'exclamation-triangle' : 'check-circle'} me-2"></i> ${msg}
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+      `;
+      // auto scroll to message
+      messageDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      // auto hide after 4 seconds
+      setTimeout(() => {
+        const alertDiv = messageDiv.querySelector('.alert');
+        if (alertDiv) {
+          const bsAlert = bootstrap.Alert.getOrCreateInstance(alertDiv);
+          bsAlert.close();
+          setTimeout(() => { messageDiv.style.display = 'none'; }, 200);
+        }
+      }, 4000);
+    }
+    
+    // Reset message on reset button click
+    const resetBtn = orderForm.querySelector('button[type="reset"]');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function() {
+        setTimeout(() => {
+          orderForm.classList.remove('was-validated');
+          if (messageDiv) {
+            messageDiv.style.display = 'none';
+            messageDiv.innerHTML = '';
+          }
+        }, 10);
+      });
+    }
+    
+    // Handle "Submit" buttons from product cards: prefill order form with product & scroll
+    const quickAddBtns = document.querySelectorAll('.quick-add');
+    quickAddBtns.forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        const productName = this.getAttribute('data-name');
+        if (productName && productSelect) {
+          let found = false;
+          for (let i = 0; i < productSelect.options.length; i++) {
+            const opt = productSelect.options[i];
+            if (opt.value === productName || opt.text.includes(productName)) {
+              productSelect.selectedIndex = i;
+              found = true;
+              break;
+            }
+          }
+          if (found) {
+            const orderSection = document.getElementById('order');
+            if (orderSection) orderSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            showMessage(`✨ "${productName}" selected in order form! Complete your details.`, false);
+            if (nameInput) nameInput.focus();
+          } else {
+            showMessage(`Could not auto-select product, please choose from dropdown.`, true);
+          }
+        }
+      });
+    });
+    
+    // Handle main order form submission
+    orderForm.addEventListener('submit', function(event) {
+      event.preventDefault();
+      
+      const name = nameInput ? nameInput.value.trim() : '';
+      const email = emailInput ? emailInput.value.trim() : '';
+      const selectedOption = productSelect.options[productSelect.selectedIndex];
+      const productValue = selectedOption?.value || '';
+      const productText = selectedOption?.text || '';
+      let quantity = parseInt(qtyInput?.value, 10);
+      if (isNaN(quantity) || quantity < 1) quantity = 1;
+      
+      let isValid = true;
+      if (!name) isValid = false;
+      if (!email || !/^\S+@\S+\.\S+$/.test(email)) isValid = false;
+      if (!productValue) isValid = false;
+      
+      orderForm.classList.add('was-validated');
+      
+      if (!isValid) {
+        showMessage('Please fill all required fields (Name, Email, Product).', true);
+        return;
+      }
+      
+      // extract price from product text
+      let priceMatch = productText.match(/\$([\d.]+)/);
+      let unitPrice = 0;
+      if (priceMatch) unitPrice = parseFloat(priceMatch[1]);
+      if (!unitPrice) {
+        const fallbackPrices = {
+          'CK TUBO': 1.99,
+          'Gab De Guzman': 2.02,
+          'Jerv Morado': 1.90,
+          
+        };
+        unitPrice = fallbackPrices[productValue] || 0;
+      }
+      
+      const total = (unitPrice * quantity).toFixed(2);
+      
+      const confirmMsg = `✅ Thank you ${name}! Your order has been placed.<br>
+      📦 Product: ${productValue}<br>
+      🔢 Quantity: ${quantity}<br>
+      💵 Total: $${total}<br>
+      📧 Confirmation sent to ${email}<br>
+      We'll ship it soon! 🚚`;
+      
+      showMessage(confirmMsg, false);
+      orderForm.classList.remove('was-validated');
+    });
+    
+    // ensure quantity min
+    if (qtyInput) {
+      qtyInput.addEventListener('change', function() {
+        if (this.value < 1) this.value = 1;
+      });
+    }
+    
+    // Smooth scroll for nav links
+    document.querySelectorAll('.navbar-nav a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId && targetId !== "#") {
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
